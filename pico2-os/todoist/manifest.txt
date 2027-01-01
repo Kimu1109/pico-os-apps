@@ -1,0 +1,6 @@
+id=todoist
+name=Todoist
+version=1.5.0
+api=29
+frame_ram=2048
+perms=net,sd

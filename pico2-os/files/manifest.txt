@@ -1,0 +1,6 @@
+id=files
+name=ファイル
+version=2.2.0
+api=24
+frame_ram=3072
+perms=sd,sdall

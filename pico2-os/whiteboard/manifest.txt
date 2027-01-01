@@ -1,0 +1,6 @@
+id=whiteboard
+name=お絵かき
+version=1.10.0
+api=19
+frame_ram=2048
+perms=sd

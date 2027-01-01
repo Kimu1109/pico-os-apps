@@ -1,0 +1,6 @@
+id=textedit
+name=テキスト
+version=1.5.0
+api=28
+frame_ram=3072
+perms=sd,sdall

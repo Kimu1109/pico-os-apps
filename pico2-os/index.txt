@@ -1,0 +1,150 @@
+P2STORE1
+
+app calc
+name=電卓
+version=1.4.1
+api=20
+frame_ram=2048
+perms=
+file app.ppb 9091 9d2d23012877b30d46813142c309b849a270794e6fea7884068afa40c445106c
+file manifest.txt 63 43f36bfed0eb2f79328b8cb04bc8f2dbf2090aacdc20515421416afc37fb4e89
+file icon.bin 2316 85ca84862ade669e45ade98be027a988d6e1b12eb663472093184b9319613251
+
+app calendar
+name=カレンダー
+version=1.4.0
+api=28
+frame_ram=2048
+perms=sd,net
+file app.ppb 5695 12ba36c50a2ec8e3bafee85ff7146ff4471a1549177758f0b960f2256a990083
+file manifest.txt 82 69e9883980e43d1a755696bd0812b91e1eaea22be59d17f10bd9797f88ce20f3
+file icon.bin 2316 607552bb3f3b1010184ece9a00a24099cabc684b674646865b3611254d57688e
+
+app clock
+name=時計
+version=2.6.0
+api=28
+frame_ram=2048
+perms=alarm
+file app.ppb 6741 25b8d917c40a72c682e0d03ce5aff8f9f75279204cc93dd8029359572f17fced
+file manifest.txt 69 e8f989c0fdfc1ac56889a2cb1cc11d42e251bfccf3f37c27065704608ee8bdbb
+file icon.bin 2316 4797afbf88c5639fc296be4ff24c2b3d70455ec41d8be4429fdccce89a3e76f9
+
+app counter
+name=カウンター
+version=1.2.1
+api=1
+frame_ram=1024
+perms=
+file app.ppb 783 c849578c4f055c8a97c1b86f57dc724e830574740263bdd4c5d88c161cdbc710
+file manifest.txt 74 09f54e032c922472127bbbdf48a4d600982e22768b086f976cfc80c63fa34927
+file icon.bin 2316 2bb5350636e00e35f6372fa1494736bc0c09ac0f13b6061c4111a6c2f9d4d64d
+
+app dice
+name=サイコロ
+version=1.0.0
+api=30
+frame_ram=1024
+perms=
+file app.ppb 1104 efbfd262382bed73ca431f8139b1a8b5c744ee49c7bb3dfa335ac69f1f8ec4d3
+file manifest.txt 69 ba160af9db71545f7ed3b9d3c197c3935fdd83f566c87a2469dd63e31590613f
+
+app files
+name=ファイル
+version=2.2.0
+api=24
+frame_ram=3072
+perms=sd,sdall
+file app.ppb 9425 5bda95d4c54819f3344ddd8b7b189d0824878dd0f95fbe01fa74ca0f2b3b0112
+file manifest.txt 78 6632e0b33f290e5edde0bfe7280c25f750d1ee25ef19191b35e54b69934c900b
+file icon.bin 2316 e127c4b308b0db93b7b836ad68f5b74fef18c4be9381b59ade18a4f62443eef9
+
+app memo
+name=メモ
+version=2.6.0
+api=28
+frame_ram=2048
+perms=sd
+file app.ppb 4111 c33fbb8c737ec5cd6f7b4100d169f14c427caabd244ae6f6965a6007b698400d
+file manifest.txt 65 e9e77792b3052fd453f6bef1cad99a0be0f7b1b3900d3da21572c51445106ca6
+file icon.bin 2316 21c976739bdc79ec0907da4731727d1ddb988d9300b6baada8c218cf65ada4f1
+
+app music
+name=音楽
+version=1.8.1
+api=28
+frame_ram=2048
+perms=sd,volume
+file app.ppb 4183 4796706ecf20ef27601f745e536fb1d4434573d47cefaba8b969f20a8aefbd5e
+file manifest.txt 73 b57136c0fa6c5a40474521267dd02d7a75287973e942ef30502a47251d33e959
+file icon.bin 2316 c418cbd905e4e1fc703e57fc03d41a179a26e5f57d934a0d35b00c5758efb345
+
+app scratchpad
+name=スクラッチ
+version=1.1.0
+api=20
+frame_ram=1024
+perms=sd
+file app.ppb 1281 3adcaf0606aa9c63f008b40de2276d625778d790b9b1bac95bacba758ec3eb39
+file manifest.txt 80 4625d02b96664a30fb96d2233b12483a4b24ef0e1ee87831573d1363162982a8
+file icon.bin 2316 587f366951caa08de8b29c15cc3b0fba5e89205e72973150a28ab6f306c0793a
+
+app terminal
+name=ターミナル
+version=1.0.0
+api=23
+frame_ram=256
+perms=
+file app.ppb 78 e5c34cefa8f1ca5377106a8a515b8fae12c0f56294ec0b2d54d2d19a540086fb
+file manifest.txt 75 e7a9538478e55cd3c5b7b169000c1bf716cf86924e9abfc6a89bee49ecd21c16
+file icon.bin 2316 856455625c5770430b0b09add5110c0cd3f85beb114cf34d283f08d3b62a35a1
+
+app textedit
+name=テキスト
+version=1.5.0
+api=28
+frame_ram=3072
+perms=sd,sdall
+file app.ppb 3437 043bfc112f6434797af7c711363758c730429ccc717b41aff58d51f001db619d
+file manifest.txt 81 d68aaabee4f4cd3bd6a51f5fd3cad208f69aaadb05184105833a58a0fae602bb
+file icon.bin 2316 f169fcafc6a2c6c910478139570f044a5f3f58a45d26ba85614be6759e20ee1d
+
+app todoist
+name=Todoist
+version=1.5.0
+api=29
+frame_ram=2048
+perms=net,sd
+file app.ppb 13522 8fedbd6c8bb7aea9e907802647ed9c84980806b9e0115866c7737aa2a271580a
+file manifest.txt 73 99531789dea403e3e5f40aa339ecd8801d62f74da9cf97617405125ca6bd059e
+file icon.bin 2316 95a468b04af4d5d48fed674d1a907eb94ea57548f52f4cb2c8267fc9b2864fbd
+
+app voice
+name=録音
+version=2.1.0
+api=19
+frame_ram=1536
+perms=mic
+file app.ppb 2771 4f4f65f73f5a4a372a7929e1d29e4aa7c5872bf5665b06f3f70a18d1b101762b
+file manifest.txt 67 555adaf17cd5d5d06fdece338403a9f4c9a65d6939e0818027d2acfda6df8563
+file icon.bin 2316 7a31d82f3bc10f81c6c1141b26b9297f9c545a1f97dcd94223f25e5d5d4041b5
+
+app weather
+name=天気
+version=1.7.0
+api=28
+frame_ram=1024
+perms=net
+file app.ppb 5136 5a508a569566e1a5a606b43ff4d0f0df8c1a1a9c2fd6dba2f0b75f4e6d57d141
+file manifest.txt 69 0dbe9710ac38cdbca05c831c8b25c439a0a7ecb0afbe1f89e19c150f10bc645d
+file icon.bin 2316 87e6f804bb531ee9bf9474ad57a3cb9f3cc2c8deeb96e45bfa3a7ebd57dc12fc
+
+app whiteboard
+name=お絵かき
+version=1.10.0
+api=19
+frame_ram=2048
+perms=sd
+file app.ppb 3246 e7859ea13e4e5ad6c9de7d4d1b6c74813f8965a8d832554ac38a5ad0372ca9f2
+file manifest.txt 78 58cf054f74a22065023f6354b368cb54cb5e8a665511ee08230392c47103fe40
+file icon.bin 2316 6d777fc7feef254ca3a5b153ee3e7304e5aced5fb29725c1430773d72b780788

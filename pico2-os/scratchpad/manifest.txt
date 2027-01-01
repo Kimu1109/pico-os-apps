@@ -1,0 +1,6 @@
+id=scratchpad
+name=スクラッチ
+version=1.1.0
+api=20
+frame_ram=1024
+perms=sd

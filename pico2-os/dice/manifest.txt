@@ -1,0 +1,6 @@
+id=dice
+name=サイコロ
+version=1.0.0
+api=30
+frame_ram=1024
+perms=

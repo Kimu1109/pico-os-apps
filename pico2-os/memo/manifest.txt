@@ -1,0 +1,6 @@
+id=memo
+name=メモ
+version=2.6.0
+api=28
+frame_ram=2048
+perms=sd
