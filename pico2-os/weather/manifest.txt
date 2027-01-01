@@ -1,0 +1,6 @@
+id=weather
+name=天気
+version=1.7.0
+api=28
+frame_ram=1024
+perms=net

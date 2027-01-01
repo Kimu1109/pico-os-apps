@@ -1,0 +1,6 @@
+id=calc
+name=電卓
+version=1.4.1
+api=20
+frame_ram=2048
+perms=

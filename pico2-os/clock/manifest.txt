@@ -1,0 +1,6 @@
+id=clock
+name=時計
+version=2.6.0
+api=28
+frame_ram=2048
+perms=alarm

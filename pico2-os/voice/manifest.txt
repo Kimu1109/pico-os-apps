@@ -1,0 +1,6 @@
+id=voice
+name=録音
+version=2.1.0
+api=19
+frame_ram=1536
+perms=mic

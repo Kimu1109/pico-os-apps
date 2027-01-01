@@ -1,0 +1,6 @@
+id=terminal
+name=ターミナル
+version=1.0.0
+api=23
+frame_ram=256
+perms=

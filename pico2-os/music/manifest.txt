@@ -1,0 +1,6 @@
+id=music
+name=音楽
+version=1.8.1
+api=28
+frame_ram=2048
+perms=sd,volume

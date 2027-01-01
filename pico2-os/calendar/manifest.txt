@@ -1,0 +1,6 @@
+id=calendar
+name=カレンダー
+version=1.4.0
+api=28
+frame_ram=2048
+perms=sd,net
