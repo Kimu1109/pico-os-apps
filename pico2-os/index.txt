@@ -51,12 +51,12 @@ file manifest.txt 69 ba160af9db71545f7ed3b9d3c197c3935fdd83f566c87a2469dd63e3159
 
 app files
 name=ファイル
-version=2.2.0
-api=24
+version=2.3.0
+api=34
 frame_ram=3072
 perms=sd,sdall
-file app.ppb 9425 5bda95d4c54819f3344ddd8b7b189d0824878dd0f95fbe01fa74ca0f2b3b0112
-file manifest.txt 78 6632e0b33f290e5edde0bfe7280c25f750d1ee25ef19191b35e54b69934c900b
+file app.ppb 10058 43a67b05aaadee7eb8a04af8dd7a82be5ddcad15d7f6a8132be57bac1e4924eb
+file manifest.txt 78 9299800f780613ee328ebad5ef6987501595220dda153a6398577b27f39455e2
 file icon.bin 2316 e127c4b308b0db93b7b836ad68f5b74fef18c4be9381b59ade18a4f62443eef9
 
 app memo
@@ -101,22 +101,22 @@ file icon.bin 2316 856455625c5770430b0b09add5110c0cd3f85beb114cf34d283f08d3b62a3
 
 app textedit
 name=テキスト
-version=1.5.0
-api=28
+version=1.6.0
+api=34
 frame_ram=3072
 perms=sd,sdall
-file app.ppb 3437 043bfc112f6434797af7c711363758c730429ccc717b41aff58d51f001db619d
-file manifest.txt 81 d68aaabee4f4cd3bd6a51f5fd3cad208f69aaadb05184105833a58a0fae602bb
+file app.ppb 3541 fd3eb74b0f52a45f34c438e8c7e3436c1aad2ed52a21d4f52f8c6a2704ae26f2
+file manifest.txt 81 8bd2a233d4d0a1c82ca49d9c7988d82d71e5b3ea5024464eb49000c87bd73f47
 file icon.bin 2316 f169fcafc6a2c6c910478139570f044a5f3f58a45d26ba85614be6759e20ee1d
 
 app todoist
 name=Todoist
-version=1.5.0
-api=29
+version=1.6.0
+api=36
 frame_ram=2048
 perms=net,sd
-file app.ppb 13522 8fedbd6c8bb7aea9e907802647ed9c84980806b9e0115866c7737aa2a271580a
-file manifest.txt 73 99531789dea403e3e5f40aa339ecd8801d62f74da9cf97617405125ca6bd059e
+file app.ppb 13546 a32ef06409aacce0ab8b04186c481240859ac1a1915707e47d8c92685b62418a
+file manifest.txt 73 36815d1be3ee707237063005872528f3a0476b63eab5702c38cf191f256ce2a3
 file icon.bin 2316 95a468b04af4d5d48fed674d1a907eb94ea57548f52f4cb2c8267fc9b2864fbd
 
 app voice
