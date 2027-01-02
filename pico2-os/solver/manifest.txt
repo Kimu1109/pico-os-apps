@@ -1,0 +1,6 @@
+id=solver
+name=関数電卓
+version=1.0.1
+api=48
+frame_ram=2048
+perms=
