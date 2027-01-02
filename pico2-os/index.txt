@@ -89,6 +89,16 @@ file app.ppb 4183 4796706ecf20ef27601f745e536fb1d4434573d47cefaba8b969f20a8aefbd
 file manifest.txt 73 b57136c0fa6c5a40474521267dd02d7a75287973e942ef30502a47251d33e959
 file icon.bin 2316 c418cbd905e4e1fc703e57fc03d41a179a26e5f57d934a0d35b00c5758efb345
 
+app ppsedit
+name=ppsエディタ
+version=1.0.0
+api=50
+frame_ram=3072
+perms=sd,sdall
+file app.ppb 3798 ab2c690363b26486c7a20bd1e7982e97448f13616702371b92a42b391d747526
+file manifest.txt 83 11d94532fb0957c80c653f6353dbdd9469a636be813bebb9ec38db6beb8af75a
+file icon.bin 2316 3a68a20fb855b58b5e3ddac0449ce5c2cda3797e451b90ae222941cc27d7c5b1
+
 app scratchpad
 name=スクラッチ
 version=1.1.0
