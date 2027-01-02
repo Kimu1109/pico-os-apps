@@ -61,12 +61,12 @@ file icon.bin 2316 e127c4b308b0db93b7b836ad68f5b74fef18c4be9381b59ade18a4f62443e
 
 app memo
 name=メモ
-version=2.6.0
+version=3.0.0
 api=28
 frame_ram=2048
 perms=sd
-file app.ppb 4111 c33fbb8c737ec5cd6f7b4100d169f14c427caabd244ae6f6965a6007b698400d
-file manifest.txt 65 e9e77792b3052fd453f6bef1cad99a0be0f7b1b3900d3da21572c51445106ca6
+file app.ppb 9014 f06a8c24fbbe645561f92d2d291337f7ef8c2fb8e208d30bcf5673df328c65c9
+file manifest.txt 65 8216b05825e86ad2992841114b072648de5da9e1b9928999f8fc20b1f9e4ba2b
 file icon.bin 2316 21c976739bdc79ec0907da4731727d1ddb988d9300b6baada8c218cf65ada4f1
 
 app music
@@ -131,12 +131,12 @@ file icon.bin 2316 7a31d82f3bc10f81c6c1141b26b9297f9c545a1f97dcd94223f25e5d5d404
 
 app weather
 name=天気
-version=1.7.0
-api=28
-frame_ram=1024
+version=2.1.0
+api=44
+frame_ram=2048
 perms=net
-file app.ppb 5136 5a508a569566e1a5a606b43ff4d0f0df8c1a1a9c2fd6dba2f0b75f4e6d57d141
-file manifest.txt 69 0dbe9710ac38cdbca05c831c8b25c439a0a7ecb0afbe1f89e19c150f10bc645d
+file app.ppb 12807 228a3cc37ef27d155e2b3bdb220b894c5b4b87707f84c2fb67add15f3621db5f
+file manifest.txt 69 dc572ff0f10c9b1ad161cdb0adab524887ebf0efa85249ab07b67e21cea8877f
 file icon.bin 2316 87e6f804bb531ee9bf9474ad57a3cb9f3cc2c8deeb96e45bfa3a7ebd57dc12fc
 
 app whiteboard
