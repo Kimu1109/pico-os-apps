@@ -99,6 +99,16 @@ file app.ppb 1281 3adcaf0606aa9c63f008b40de2276d625778d790b9b1bac95bacba758ec3eb
 file manifest.txt 80 4625d02b96664a30fb96d2233b12483a4b24ef0e1ee87831573d1363162982a8
 file icon.bin 2316 587f366951caa08de8b29c15cc3b0fba5e89205e72973150a28ab6f306c0793a
 
+app solver
+name=関数電卓
+version=1.0.1
+api=48
+frame_ram=2048
+perms=
+file app.ppb 7156 bd8ffebbd36b1173a705277ed4b0a87095fe4320e2e004d9d87b7fcd26abc9f6
+file manifest.txt 71 f30b6fdb1cec0f0439764b25fb3cbdc0d7b23f07ef6f90857ee3e10c7c6e37cd
+file icon.bin 2316 9630d11171130a10fcc83d1c58797a6ce1190ffb05b0f489a4bddf22abf61f8e
+
 app terminal
 name=ターミナル
 version=1.0.0
