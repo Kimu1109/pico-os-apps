@@ -1,0 +1,6 @@
+id=browser
+name=ブラウザ
+version=1.0.0
+api=45
+perms=net,sd
+frame_ram=2048

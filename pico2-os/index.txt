@@ -1,5 +1,15 @@
 P2STORE1
 
+app browser
+name=ブラウザ
+version=1.0.0
+api=45
+frame_ram=2048
+perms=net,sd
+file app.ppb 10049 83c8059607a9b8a7388ace9d831ab3432a921500ae543266c80416e4f5b6fba8
+file manifest.txt 78 76ac3746075f65c2674906516e534053c946068d91d307bbccf4233424f86b19
+file icon.bin 2316 5340a7b4b6815748f7dd71fb4259a91429969fec7bb62ec7bcc2e6fe9ec0eae8
+
 app calc
 name=電卓
 version=1.4.1
