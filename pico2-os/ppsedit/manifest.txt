@@ -1,0 +1,6 @@
+id=ppsedit
+name=ppsエディタ
+version=1.0.0
+api=50
+frame_ram=3072
+perms=sd,sdall
